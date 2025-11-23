@@ -10,6 +10,5 @@ Sim, jogos em WebGL têm um tempo de carregamento maior. Recomenda-se aguardar a
 Você pode reportar no link abaixo:  
 👉 <a href="https://docs.google.com/forms/d/e/1FAIpQLSe4RjJ3oGOuxJQ1V4sD7vSxTDTXceePlN11r5aY5B2T-ipIug/viewform">Formulário</a>
 
-### **4. Quem desenvolveu o projeto?**
-Este jogo foi desenvolvido como trabalho acadêmico para estudo de desenvolvimento Unity, responsividade e boas práticas.
-<p> para conhecer os integrantes acesse o site oficial do jogo.</p>
+### **Quero saber mais sobre o projeto**
+[Acesse a wiki oficial do projeto para mais informações](./home)
